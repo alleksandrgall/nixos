@@ -57,6 +57,14 @@ let
     command = "${pkgs.nodejs}/bin/npx --yes @zereight/mcp-gitlab";
   };
 
+  mcp-jira-getshop = mkTokenServer {
+    name = "mcp-jira-getshop";
+    secret = "jira-personal-access-token";
+    envVar = "JIRA_PERSONAL_TOKEN";
+    extraEnv.JIRA_URL = "https://jira.getshop.tv";
+    command = "${pkgs.uv}/bin/uvx --python ${pkgs.python3}/bin/python3 mcp-atlassian";
+  };
+
   mcp-perplexity = mkTokenServer {
     name = "mcp-perplexity";
     secret = "perplexity-token";
@@ -138,6 +146,10 @@ let
   '';
 in
 projectDir: context: {
+  jira-getshop = {
+    command = "${mcp-jira-getshop}/bin/mcp-jira-getshop";
+  };
+
   gitlab = {
     command = "${mcp-gitlab}/bin/mcp-gitlab";
   };

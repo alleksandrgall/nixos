@@ -198,9 +198,8 @@
                   ];
                 };
                 wsl.defaultUser = localName;
-                wsl.wslConf.network.generateResolvConf = false;
+                wsl.wslConf.network.generateResolvConf = true;
                 virtualisation.docker.enable = true;
-                networking.nameservers = [ "1.1.1.1" ];
                 boot.kernel.sysctl = {
                   "vm.min_free_kbytes" = 262144; # 256MB резерв high-order под vmbus_alloc_ring
                   "vm.compaction_proactiveness" = 40; # default 20 — активнее уплотняет фрагментацию

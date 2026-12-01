@@ -32,7 +32,7 @@ let
         mcp = lib.mapAttrs (_: server: {
           type = "local";
           command = [ server.command ] ++ (server.args or [ ]);
-        }) (lib.getAttrs names (mkServers (projectDir dir) "ide"));
+        }) (lib.getAttrs ([ "jira-getshop" ] ++ names) (mkServers (projectDir dir) "ide"));
       }
     );
 
@@ -77,7 +77,7 @@ let
       root="$(git rev-parse --show-toplevel 2>/dev/null || true)"
       [[ -n "$root" ]] || root="$PWD"
 
-      cfg=""
+      cfg=${mkOpenCodeJson "" [ ]}
       case "$root" in
       ${openCodeDispatch}
       esac
@@ -99,6 +99,7 @@ in
 
   sops.secrets = lib.genAttrs [
     "gitlab-personal-access-token"
+    "jira-personal-access-token"
     "perplexity-token"
     "grafana-mcp-service-account-token"
   ] (_: {
