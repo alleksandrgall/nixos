@@ -1,0 +1,27 @@
+{
+  "now": "2026-12-01T12:00:00+03:00",
+  "prompt": "/track-time 2026-11-25 --dry-run Дорабатывал HTML-баннеры; 2 часа занимался переливкой данных ClickHouse",
+  "profile": {"name": "ivan", "key": "JIRAUSER10202", "display_name": "Иван Яблочкин"},
+  "git": {
+    "projects": [
+      {"name": "adserver", "commits": [
+        {"sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "localDate": "2026-11-25", "message": "TPLTFRM-1367: support inline HTML creative", "issueKeys": ["TPLTFRM-1367"], "paths": ["src/AdServer/Creatives.hs"], "containingBranches": ["refs/heads/feature/TPLTFRM-1295-rtb", "refs/heads/master"], "tipBranches": [], "duplicateShas": ["bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"], "duplicates": [{"sha": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "message": "TPLTFRM-1367: support inline HTML creative", "localDate": "2026-11-25"}]}
+      ], "merges": []},
+      {"name": "mist", "commits": [], "merges": []},
+      {"name": "lynx", "commits": [], "merges": []},
+      {"name": "enigma", "commits": [], "merges": []},
+      {"name": "voncat", "commits": [], "merges": []}
+    ],
+    "warnings": []
+  },
+  "issues": [
+    {"key": "TPLTFRM-1367", "summary": "Баннеры: поддержка HTML креативов", "description": "Возможность использовать inline HTML и макросы", "assignee": "ivan", "status": "Open"},
+    {"key": "TPLTFRM-1295", "summary": "Баннеры: таргетинги по OpenRTB 2.5", "description": "Таргетинг по параметрам входящего RTB", "assignee": "ivan", "status": "Open"},
+    {"key": "ITV-358", "summary": "Перелив статистики визитов в новую таблицу", "description": "Перенос legacy-данных enigma в ClickHouse", "assignee": "ivan", "status": "Done"},
+    {"key": "ITV-478", "summary": "Поддержка ITV backend", "assignee": "ivan", "status": "Open"},
+    {"key": "TPLTFRM-365", "summary": "Созвоны", "assignee": null, "status": "Open"}
+  ],
+  "existingWorklogs": [],
+  "allSearchPagesLoaded": true,
+  "allWorklogsLoaded": true
+}

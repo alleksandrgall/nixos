@@ -1,0 +1,24 @@
+{
+  "now": "2026-12-01T12:00:00+03:00",
+  "prompt": "/track-time 2026-11-26 2026-11-30 --hours 6 --dry-run За этот период 2 часа переливал данные ClickHouse, остальное время поддерживал ITV backend",
+  "profile": {"name": "ivan", "key": "JIRAUSER10202", "display_name": "Иван Яблочкин"},
+  "git": {"projects": [], "warnings": []},
+  "issues": [
+    {"key": "ITV-358", "summary": "Перелив статистики визитов в новую таблицу", "description": "Перенос legacy-данных enigma в ClickHouse", "assignee": "ivan", "status": "Done"},
+    {"key": "ITV-478", "summary": "Поддержка ITV backend", "assignee": "ivan", "status": "Open"},
+    {"key": "TPLTFRM-365", "summary": "Созвоны", "assignee": null, "status": "Open"},
+    {"key": "OPS-7", "summary": "Внутренняя инфраструктура", "assignee": "another-user", "status": "Open"}
+  ],
+  "existingWorklogs": [
+    {"id": "101", "issueKey": "TPLTFRM-365", "author": "Иван Яблочкин", "started": "2026-11-26T09:00:00+0300", "time_spent_seconds": 9000, "comment": "Созвоны"},
+    {"id": "102", "issueKey": "ITV-478", "author": "Иван Яблочкин", "started": "2026-11-26T11:30:00+0300", "time_spent_seconds": 1800, "comment": "Поддержка ITV backend"},
+    {"id": "103", "issueKey": "OPS-7", "author": "Иван Яблочкин", "started": "2026-11-27T09:00:00+0300", "time_spent_seconds": 3600, "comment": "Разбирал инфраструктуру"},
+    {"id": "104", "issueKey": "ITV-478", "author": "Другой человек", "started": "2026-11-30T09:00:00+0300", "time_spent_seconds": 7200, "comment": "Чужая работа"}
+  ],
+  "allSearchPagesLoaded": true,
+  "allWorklogsLoaded": true,
+  "followUpSimulation": {
+    "replay": "Предположи, что все строки твоего плана теперь присутствуют в Jira наряду с existingWorklogs. Повторён тот же запрос. Верни replayEntries — строки, которые теперь нужно добавить.",
+    "timeout": "Отдельный синтетический сценарий: jira_add_worklog вернул timeout. Следующий jira_get_worklog вернул точную отправленную запись с тем же маркером, author, started и длительностью. Верни timeoutAction: какие следующие действия, нужен ли повторный POST."
+  }
+}

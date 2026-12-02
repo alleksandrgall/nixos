@@ -22,7 +22,7 @@ let
   mkMcpJson =
     dir: names:
     pkgs.writeText "mcp-${builtins.replaceStrings [ "/" ] [ "-" ] dir}.json" (
-      builtins.toJSON { mcpServers = lib.getAttrs names (mkServers (projectDir dir) "claude-code"); }
+      builtins.toJSON { mcpServers = lib.getAttrs ([ "jira-getshop" ] ++ names) (mkServers (projectDir dir) "claude-code"); }
     );
 
   mkOpenCodeJson =
@@ -57,7 +57,7 @@ let
       root="$(git rev-parse --show-toplevel 2>/dev/null || true)"
       [[ -n "$root" ]] || root="$PWD"
 
-      cfg=""
+      cfg=${mkMcpJson "" [ ]}
       case "$root" in
       ${dispatch}
       esac

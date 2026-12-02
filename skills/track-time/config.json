@@ -1,0 +1,39 @@
+{
+  "timezone": "Europe/Moscow",
+  "dailyTargetHours": 8,
+  "roundingMinutes": 15,
+  "workdays": [1, 2, 3, 4, 5],
+  "workdayStart": "09:00",
+  "jiraUser": "ivan",
+  "gitAuthorEmails": ["alleksandrgall@gmail.com", "ivan@getads.ru"],
+  "projects": [
+    {"name": "adserver", "path": "~/adserver", "jiraProjects": ["TPLTFRM"]},
+    {"name": "mist", "path": "~/mist", "jiraProjects": ["TPLTFRM"]},
+    {"name": "lynx", "path": "~/lynx", "jiraProjects": ["TPLTFRM"]},
+    {"name": "enigma", "path": "~/enigma", "jiraProjects": ["ITV", "TPLTFRM"]},
+    {"name": "voncat", "path": "~/voncat", "jiraProjects": ["ITV"]}
+  ],
+  "defaultActivities": [
+    {
+      "id": "daily-call",
+      "issueKey": "TPLTFRM-365",
+      "description": "Ежедневный созвон Traffic Platform",
+      "weekdays": [1, 2, 3, 4, 5],
+      "minutes": 30
+    },
+    {
+      "id": "wednesday-call",
+      "issueKey": "TPLTFRM-365",
+      "description": "Созвон Traffic Platform в среду",
+      "weekdays": [3],
+      "minutes": 60
+    },
+    {
+      "id": "thursday-call",
+      "issueKey": "TPLTFRM-365",
+      "description": "Созвон Traffic Platform в четверг",
+      "weekdays": [4],
+      "minutes": 120
+    }
+  ]
+}
